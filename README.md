@@ -1,3 +1,11 @@
+# Skydex catalog preview
+
+[**Try three offline searches →**](catalog/README.md) · [Download the JSONL snapshot](https://raw.githubusercontent.com/dlab-anton/skydex/catalog-preview/catalog/v1.jsonl) · [Review the generator and tests](https://github.com/dlab-anton/skydex/commit/b2d1ae0ee838483ed029960116927aaa4112e935)
+
+This fork demonstrates how to find individual targets inside batch publications. The demo uses a fixed snapshot of 1,342 findings and 290 member rows. No website or workflow changes are active.
+
+---
+
 # skydex
 
 An open, PR-first ledger for astronomical findings of **any** kind — not limited to any subfield, wavelength, or object class.
